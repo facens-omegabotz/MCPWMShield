@@ -1,0 +1,26 @@
+{
+  "name": "MCPWMShield",
+  "version": "0.1.0",
+  "description": "Motor shield for Arduino framework ESP32 microcontrollers implemented with the MCPWM API.",
+  "keywords": "motor, motors, pwm, mcpwm",
+  "homepage": "https://github.com/facens-omegabotz/MCPWMShield",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/facens-omegabotz/MCPWMShield.git"
+  },
+  "authors" :
+  [
+     {
+       "name":"Felipe Mastromauro Corrêa",
+       "email":"fe03mastromauro@gmail.com",
+       "maintainer": true
+     }
+  ],
+  "license": "GNU GPL-2.0",
+  "frameworks": "arduino",
+  "platforms": ["espressif32"],
+  "headers": "MCPWMShield.hpp",
+  "examples": "examples/*/*.ino",
+  "export": {"exclude": [".github", "pictures"]}
+}
