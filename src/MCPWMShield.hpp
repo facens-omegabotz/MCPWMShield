@@ -32,6 +32,7 @@ struct Motor {
   mcpwm_timer_t timer;
   mcpwm_io_signals_t left_pin_signal;
   mcpwm_io_signals_t right_pin_signal;
+  int16_t speed;
 };
 
 class MCPWMShield {
@@ -43,11 +44,11 @@ class MCPWMShield {
 
   public:
     MCPWMShield(Motor &motor_a, Motor &motor_b, mcpwm_config_t &global_config);
+    void Init();
     inline Direction get_cur_direction();
-    void SetDirection(Direction d);
-    void SetSpeed(Speed s);
     void SetSpeedAndDirection(Speed s, Direction d);
-    void SetSpeedsValues(int16_t motor_a_speed, int16_t motor_b_speed);
+    void SetSpeedsValues(std::pair<int16_t, int16_t> motor_values);
+    void SetSpeedsValues();
 };
 
 #endif
